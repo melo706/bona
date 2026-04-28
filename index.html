@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>bondu | AI Plush Toy Waitlist</title>
+    <meta
+      name="description"
+      content="Join the bondu waitlist. Help shape the first AI plush toy experience for your child with safety and parent controls at the core."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <header class="hero card">
+        <p class="badge">Early access waitlist</p>
+        <h1>bondu — A screen-free AI plush toy that talks, plays, and grows with your child.</h1>
+        <p class="lead">
+          Built with <strong>safety</strong> and <strong>parent controls</strong> at its core. bondu brings two-way play to life through conversation,
+          sparking imagination, building confidence, and making learning feel like play.
+        </p>
+        <p class="transcript"><strong>Deutsch:</strong> bondu ist ein bildschirmfreies, intelligentes Kuscheltier, das mit deinem Kind spricht, spielt und mit seiner Fantasie wächst — mit Sicherheit und Elternkontrollen im Mittelpunkt.</p>
+      </header>
+
+      <section class="card">
+        <h2>Why choose bondu?</h2>
+        <ul class="benefits">
+          <li>🧠 <strong>Smarter Play, Every Day</strong> — Adapts to your child’s age, interests, and moods.</li>
+          <li>💬 <strong>Language & Confidence Builder</strong> — Encourages expression, empathy, and storytelling.</li>
+          <li>✨ <strong>Imagination Unleashed</strong> — Turns everyday moments into magical adventures.</li>
+          <li>📵 <strong>Screen-Free Fun</strong> — Keeps kids engaged without relying on screens.</li>
+          <li>🤸 <strong>Encourages Active Play</strong> — Motion-based games invite movement and exploration.</li>
+          <li>🔒 <strong>Parent-Approved Safety</strong> — Designed for child safety and family peace of mind.</li>
+        </ul>
+        <p class="transcript"><strong>Deutsch:</strong> bondu bietet intelligentes, bildschirmfreies Spielen, stärkt Sprache und Selbstvertrauen, fördert Bewegung und Kreativität und legt großen Wert auf Sicherheit.</p>
+      </section>
+
+      <section class="card">
+        <h2>Join the waitlist</h2>
+        <p>Only your email is mandatory. All 5 product questions are optional, but your answers directly shape what we build first.</p>
+
+        <form id="waitlist-form" novalidate>
+          <div class="field">
+            <label for="email">Email <span aria-hidden="true">*</span></label>
+            <input id="email" name="email" type="email" inputmode="email" autocomplete="email" required placeholder="you@example.com" />
+            <small class="hint">Required / Pflichtfeld</small>
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label for="q1">Q1 (Optional): What age group should we design for first?</label>
+              <select id="q1" name="q1">
+                <option value="">Select one</option>
+                <option>2–4 years</option>
+                <option>5–7 years</option>
+                <option>8–10 years</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="q2">Q2 (Optional): Which subject should we build first?</label>
+              <select id="q2" name="q2">
+                <option value="">Select one</option>
+                <option>Language & storytelling</option>
+                <option>Math & logic</option>
+                <option>Science discovery</option>
+                <option>Social-emotional learning</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="q3">Q3 (Optional): What monthly price feels right?</label>
+              <select id="q3" name="q3">
+                <option value="">Select one</option>
+                <option>€5–8</option>
+                <option>€9–12</option>
+                <option>€13–15</option>
+                <option>€16+</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="q4">Q4 (Optional): Which benefit matters most?</label>
+              <select id="q4" name="q4">
+                <option value="">Select one</option>
+                <option>Data privacy & security</option>
+                <option>Educational impact</option>
+                <option>Screen-free convenience</option>
+                <option>Personalized conversations</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="q5">Q5 (Optional): Would you place a refundable early deposit to reserve bondu?</label>
+              <select id="q5" name="q5">
+                <option value="">Select one</option>
+                <option>Yes, definitely</option>
+                <option>Maybe, I need details</option>
+                <option>No, I prefer to wait</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit">Join waitlist</button>
+          <p id="form-message" role="status" aria-live="polite"></p>
+        </form>
+
+        <p class="transcript"><strong>Deutsch:</strong> Nur die E-Mail ist Pflicht. Alle fünf Fragen sind optional und helfen uns, Produkt, Preis und Prioritäten besser zu planen.</p>
+      </section>
+
+      <section class="card admin-panel" aria-label="Local admin export">
+        <h2>Local waitlist export</h2>
+        <p>This browser stores submissions locally (no backend required). You can export CSV anytime.</p>
+        <div class="admin-actions">
+          <button id="download-csv" type="button">Download CSV</button>
+          <button id="clear-local" type="button" class="secondary">Clear local entries</button>
+        </div>
+        <p id="entry-count"></p>
+      </section>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
